@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: Binding Interface Analyzer
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - name: Kiattawee Choowongkomon
+    alias: kiattaweechoowongkomon
+repository-code: "https://github.com/kiattaweechoowongkomon/binding-interface-analyzer"
+url: "https://kiattaweechoowongkomon.github.io/binding-interface-analyzer/"
+abstract: >-
+  A browser-based tool for analysing protein-ligand binding interfaces from a
+  PDB file. Detects hydrogen bonds, water bridges, halogen bonds, salt bridges,
+  pi-system and hydrophobic contacts from 3D geometry, and renders them as a 2D
+  interaction map, a LigPlot-style plot, an interactive 3D scene, a per-atom
+  contribution map, an interaction fingerprint and an interface wheel. Runs
+  entirely client-side; structures are never uploaded.
+keywords:
+  - structural biology
+  - protein-ligand interactions
+  - molecular visualization
+  - binding site analysis
+  - structure-based drug design
+license: MIT
+version: 1.0.0
+date-released: "2026-12-05"
